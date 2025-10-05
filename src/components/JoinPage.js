@@ -4,7 +4,7 @@ import toast from 'react-hot-toast';
 import axios from 'axios';
 import './JoinPage.css';
 
-const API_BASE = process.env.REACT_APP_API_URL || 'http://localhost:5000';
+const API_BASE = process.env.REACT_APP_API_URL || 'https://talrn-login-backend.onrender.com';
 
 const JoinPage = () => {
   const [accountType, setAccountType] = useState('individual');
