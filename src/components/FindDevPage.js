@@ -19,12 +19,38 @@ const PROFILES_PER_PAGE = 6;
 function FindDevPage() {
   const [currentPage, setCurrentPage] = useState(1);
   const [selectedDeveloper, setSelectedDeveloper] = useState(null);
+  const [searchTerm, setSearchTerm] = useState('');
   
-  // Calculate pagination
-  const totalPages = Math.ceil(developers.length / PROFILES_PER_PAGE);
+  // Filter developers based on search term
+  const filteredDevelopers = developers.filter(developer => {
+    if (!searchTerm.trim()) return true;
+    
+    const searchLower = searchTerm.toLowerCase();
+    
+    // Search in technical skills
+    const hasMatchingSkill = developer.technical_skills.some(skill => 
+      skill.skill.toLowerCase().includes(searchLower)
+    );
+    
+    // Search in other skills
+    const hasMatchingOtherSkill = developer.other_skills.some(skill => 
+      skill.toLowerCase().includes(searchLower)
+    );
+    
+    // Search in work title
+    const hasMatchingTitle = developer.work_title.toLowerCase().includes(searchLower);
+    
+    // Search in name
+    const hasMatchingName = developer.name.toLowerCase().includes(searchLower);
+    
+    return hasMatchingSkill || hasMatchingOtherSkill || hasMatchingTitle || hasMatchingName;
+  });
+  
+  // Calculate pagination for filtered results
+  const totalPages = Math.ceil(filteredDevelopers.length / PROFILES_PER_PAGE);
   const startIndex = (currentPage - 1) * PROFILES_PER_PAGE;
   const endIndex = startIndex + PROFILES_PER_PAGE;
-  const currentDevelopers = developers.slice(startIndex, endIndex);
+  const currentDevelopers = filteredDevelopers.slice(startIndex, endIndex);
 
   const handlePrevious = () => {
     setCurrentPage(prev => Math.max(prev - 1, 1));
@@ -44,6 +70,16 @@ function FindDevPage() {
 
   const handleCloseModal = () => {
     setSelectedDeveloper(null);
+  };
+
+  const handleSearchChange = (e) => {
+    setSearchTerm(e.target.value);
+    setCurrentPage(1); // Reset to first page when searching
+  };
+
+  const clearSearch = () => {
+    setSearchTerm('');
+    setCurrentPage(1);
   };
   return (
     <div className="finddev-page">
@@ -69,8 +105,26 @@ function FindDevPage() {
 
       <section className="finddev-content">
         <div className="search-bar">
-          <input type="text" placeholder="Search for skills" />
+          <input 
+            type="text" 
+            placeholder="Search for skills, languages, or developers..." 
+            value={searchTerm}
+            onChange={handleSearchChange}
+          />
+          {searchTerm && (
+            <button className="clear-search" onClick={clearSearch}>×</button>
+          )}
         </div>
+
+        {/* Search Results Info */}
+        {searchTerm && (
+          <div className="search-results-info">
+            <p>
+              Found {filteredDevelopers.length} developer{filteredDevelopers.length !== 1 ? 's' : ''} 
+              {searchTerm && ` matching "${searchTerm}"`}
+            </p>
+          </div>
+        )}
 
         <div className="profiles-grid">
           {currentDevelopers.map((dev) => (
@@ -107,36 +161,48 @@ function FindDevPage() {
           ))}
         </div>
 
-        {/* Pagination Controls */}
-        <div className="pagination">
-          <button 
-            className="pagination-btn" 
-            onClick={handlePrevious}
-            disabled={currentPage === 1}
-          >
-            Previous
-          </button>
-          
-          <div className="pagination-numbers">
-            {Array.from({ length: totalPages }, (_, i) => i + 1).map((pageNumber) => (
-              <button
-                key={pageNumber}
-                className={`pagination-number ${currentPage === pageNumber ? 'active' : ''}`}
-                onClick={() => handlePageClick(pageNumber)}
-              >
-                {pageNumber}
-              </button>
-            ))}
+        {/* Pagination Controls - Only show if there are results */}
+        {filteredDevelopers.length > 0 && (
+          <div className="pagination">
+            <button 
+              className="pagination-btn" 
+              onClick={handlePrevious}
+              disabled={currentPage === 1}
+            >
+              Previous
+            </button>
+            
+            <div className="pagination-numbers">
+              {Array.from({ length: totalPages }, (_, i) => i + 1).map((pageNumber) => (
+                <button
+                  key={pageNumber}
+                  className={`pagination-number ${currentPage === pageNumber ? 'active' : ''}`}
+                  onClick={() => handlePageClick(pageNumber)}
+                >
+                  {pageNumber}
+                </button>
+              ))}
+            </div>
+            
+            <button 
+              className="pagination-btn" 
+              onClick={handleNext}
+              disabled={currentPage === totalPages}
+            >
+              Next
+            </button>
           </div>
-          
-          <button 
-            className="pagination-btn" 
-            onClick={handleNext}
-            disabled={currentPage === totalPages}
-          >
-            Next
-          </button>
-        </div>
+        )}
+
+        {/* No Results Message */}
+        {searchTerm && filteredDevelopers.length === 0 && (
+          <div className="no-results">
+            <p>No developers found matching "{searchTerm}"</p>
+            <button className="clear-search-btn" onClick={clearSearch}>
+              Clear search and show all developers
+            </button>
+          </div>
+        )}
       </section>
 
       {/* Developer Profile Modal */}
