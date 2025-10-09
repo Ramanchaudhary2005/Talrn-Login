@@ -1,0 +1,161 @@
+.finddev-page {
+  max-width: 1200px;
+  margin: 24px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 24px;
+}
+
+.finddev-sidebar {
+  position: sticky;
+  top: 88px;
+  align-self: start;
+}
+
+.sidebar-section {
+  background: #fff;
+  border: 1px solid #E6EAF2;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.sidebar-section h3 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+}
+
+.sidebar-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-section li {
+  padding: 8px 0;
+  color: #4A4A4A;
+}
+
+.finddev-content {
+  min-width: 0;
+}
+
+.search-bar {
+  background: #fff;
+  border: 1px solid #E6EAF2;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+.search-bar input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.profiles-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.profile-card {
+  background: #fff;
+  border: 1px solid #E6EAF2;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.profile-header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.avatar-circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #EEF2FF;
+  color: #4A70FF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.profile-name {
+  font-weight: 600;
+}
+
+.profile-title {
+  color: #666;
+  font-size: 14px;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.chip {
+  background: #F5F9FC;
+  border: 1px solid #E6EAF2;
+  color: #4A4A4A;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.profile-desc {
+  color: #444;
+  line-height: 1.5;
+}
+
+.industries {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.industries-label {
+  color: #777;
+}
+
+.industries-list {
+  color: #222;
+  margin-left: 6px;
+}
+
+.card-actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.link-button {
+  background: none;
+  border: none;
+  color: #4A70FF;
+  cursor: pointer;
+  padding: 0;
+  font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+  .profiles-grid {
+    grid-template-columns: 1fr;
+  }
+  .finddev-page {
+    grid-template-columns: 1fr;
+  }
+  .finddev-sidebar {
+    position: static;
+  }
+}
+
+

@@ -20,7 +20,7 @@ const Header = () => {
               <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
             </svg>
           </a>
-          <a href="#find-ios" className="nav-link">Find iOS Dev</a>
+          <Link to="/find-dev" className="nav-link">Find Dev</Link>
           <a href="#apply-vendor" className="nav-link">Apply as Vendor</a>
         </nav>
 

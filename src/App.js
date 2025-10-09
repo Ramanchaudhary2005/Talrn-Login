@@ -7,6 +7,7 @@ import HomePage from './components/HomePage';
 import JoinPage from './components/JoinPage';
 import LoginPage from './components/LoginPage';
 import SuccessPage from './components/SuccessPage';
+import FindDevPage from './components/FindDevPage';
 import './App.css';
 
 function App() {
@@ -21,6 +22,7 @@ function App() {
             <Route path="/join" element={<JoinPage />} />
             <Route path="/login" element={<LoginPage />} />
             <Route path="/success" element={<SuccessPage />} />
+            <Route path="/find-dev" element={<FindDevPage />} />
           </Routes>
         </main>
         <Footer />
