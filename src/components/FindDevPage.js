@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import './FindDevPage.css';
 import DeveloperProfileModal from './DeveloperProfileModal';
-import profilesData from '../../frofile.json';
+import profilesData from '../profiles.json';
 
 // Generate unique IDs for each developer
 const developers = profilesData.map((profile, index) => ({
