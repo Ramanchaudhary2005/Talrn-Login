@@ -1,38 +1,50 @@
-import React from 'react';
+import React, { useState } from 'react';
 import './FindDevPage.css';
+import DeveloperProfileModal from './DeveloperProfileModal';
+import profilesData from '../../frofile.json';
 
-const mockDevelopers = [
-  {
-    id: 'AXQ2263',
-    name: 'Fifadra J',
-    title: 'Team Lead, 7 years',
-    skills: ['Python', 'AWS', 'PostgreSQL'],
-    industries: ['Automobile', 'Communications and Media'],
-  },
-  {
-    id: 'AXQ2735',
-    name: 'Borhade S',
-    title: 'PHP Laravel Developer, 7 years',
-    skills: ['PHP', 'Laravel', 'Vue.js'],
-    industries: ['IT services'],
-  },
-  {
-    id: 'AXF171',
-    name: 'Kumar S',
-    title: 'Front End Developer, 12 years',
-    skills: ['PHP', 'JavaScript', 'xamp'],
-    industries: ['Ecommerce', 'Fintech'],
-  },
-  {
-    id: 'AXO23617',
-    name: 'Daudia K',
-    title: 'Senior React Native, 11 years',
-    skills: ['SwiftUI', 'Xcode', 'Git'],
-    industries: ['Ecommerce', 'Finance', 'Food Delivery', 'Healthcare'],
-  },
-];
+// Generate unique IDs for each developer
+const developers = profilesData.map((profile, index) => ({
+  id: `AX${String.fromCharCode(65 + Math.floor(index / 26))}${String(index + 1000).padStart(4, '0')}`,
+  name: profile.name,
+  title: `${profile.work_title}, ${profile.total_experience}`,
+  skills: profile.technical_skills.map(skill => skill.skill),
+  summary: profile.summary,
+  availability: profile.availability,
+  ...profile // Include all other properties from the JSON
+}));
+
+const PROFILES_PER_PAGE = 6;
 
 function FindDevPage() {
+  const [currentPage, setCurrentPage] = useState(1);
+  const [selectedDeveloper, setSelectedDeveloper] = useState(null);
+  
+  // Calculate pagination
+  const totalPages = Math.ceil(developers.length / PROFILES_PER_PAGE);
+  const startIndex = (currentPage - 1) * PROFILES_PER_PAGE;
+  const endIndex = startIndex + PROFILES_PER_PAGE;
+  const currentDevelopers = developers.slice(startIndex, endIndex);
+
+  const handlePrevious = () => {
+    setCurrentPage(prev => Math.max(prev - 1, 1));
+  };
+
+  const handleNext = () => {
+    setCurrentPage(prev => Math.min(prev + 1, totalPages));
+  };
+
+  const handlePageClick = (pageNumber) => {
+    setCurrentPage(pageNumber);
+  };
+
+  const handleProfileClick = (developer) => {
+    setSelectedDeveloper(developer);
+  };
+
+  const handleCloseModal = () => {
+    setSelectedDeveloper(null);
+  };
   return (
     <div className="finddev-page">
       <aside className="finddev-sidebar">
@@ -61,10 +73,10 @@ function FindDevPage() {
         </div>
 
         <div className="profiles-grid">
-          {mockDevelopers.map((dev) => (
-            <article key={dev.id} className="profile-card">
+          {currentDevelopers.map((dev) => (
+            <article key={dev.id} className="profile-card" onClick={() => handleProfileClick(dev)}>
               <div className="profile-header">
-                <div className="avatar-circle">A</div>
+                <div className="avatar-circle">{dev.name.charAt(0)}</div>
                 <div className="profile-meta">
                   <div className="profile-name">{dev.name}</div>
                   <div className="profile-title">{dev.title}</div>
@@ -72,26 +84,66 @@ function FindDevPage() {
               </div>
 
               <div className="chip-row">
-                {dev.skills.map((s) => (
-                  <span key={s} className="chip">{s}</span>
+                {dev.skills.slice(0, 6).map((skill) => (
+                  <span key={skill} className="chip">{skill}</span>
                 ))}
+                {dev.skills.length > 6 && (
+                  <span className="chip">+{dev.skills.length - 6} more</span>
+                )}
               </div>
 
-              <p className="profile-desc">Seasoned developer with strong track record delivering high-quality, scalable solutions.</p>
+              <p className="profile-desc">{dev.summary}</p>
 
               <div className="industries">
-                <span className="industries-label">Industries:</span>
-                <span className="industries-list">{dev.industries.join(', ')}</span>
+                <span className="industries-label">Availability:</span>
+                <span className="industries-list">{dev.availability}</span>
               </div>
 
               <div className="card-actions">
-                <button className="link-button">Hire {dev.name.split(' ')[0]}</button>
-                <button className="link-button">Download PDF</button>
+                <button className="link-button" onClick={(e) => { e.stopPropagation(); }}>Hire {dev.name.split(' ')[0]}</button>
+                <button className="link-button" onClick={(e) => { e.stopPropagation(); }}>Download PDF</button>
               </div>
             </article>
           ))}
         </div>
+
+        {/* Pagination Controls */}
+        <div className="pagination">
+          <button 
+            className="pagination-btn" 
+            onClick={handlePrevious}
+            disabled={currentPage === 1}
+          >
+            Previous
+          </button>
+          
+          <div className="pagination-numbers">
+            {Array.from({ length: totalPages }, (_, i) => i + 1).map((pageNumber) => (
+              <button
+                key={pageNumber}
+                className={`pagination-number ${currentPage === pageNumber ? 'active' : ''}`}
+                onClick={() => handlePageClick(pageNumber)}
+              >
+                {pageNumber}
+              </button>
+            ))}
+          </div>
+          
+          <button 
+            className="pagination-btn" 
+            onClick={handleNext}
+            disabled={currentPage === totalPages}
+          >
+            Next
+          </button>
+        </div>
       </section>
+
+      {/* Developer Profile Modal */}
+      <DeveloperProfileModal 
+        developer={selectedDeveloper} 
+        onClose={handleCloseModal} 
+      />
     </div>
   );
 }

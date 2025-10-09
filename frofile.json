@@ -1,0 +1,1138 @@
+[
+  {
+    "name": "Alice Kim",
+    "work_title": "Front-End Developer",
+    "summary": "Skilled front-end developer experienced in creating visually stunning and user-friendly websites using UI/UX design principles.",
+    "availability": "Full-time",
+    "total_experience": "5 years",
+    "technical_skills": [
+      {"skill": "JavaScript", "experience": "5 Years"},
+      {"skill": "TypeScript", "experience": "4 Years"},
+      {"skill": "React", "experience": "4 Years"},
+      {"skill": "HTML5", "experience": "5 Years"},
+      {"skill": "CSS3/SASS", "experience": "5 Years"},
+      {"skill": "Webpack", "experience": "3 Years"},
+      {"skill": "Figma", "experience": "3 Years"}
+    ],
+    "other_skills": ["Responsive Design", "UI/UX Principles", "Agile Methodologies", "RESTful APIs", "Component-Based Architecture", "Cross-Browser Compatibility"],
+    "projects": [
+      {
+        "title": "E-commerce Platform Revamp",
+        "description": "Led the front-end development for a complete redesign of a major e-commerce website, focusing on improving user experience and mobile responsiveness, resulting in a 20% increase in conversion rates.",
+        "roles_and_responsibilities": "Developed reusable UI components using React and TypeScript. Collaborated with UX designers to translate wireframes into high-quality code. Optimized application for maximum speed and scalability.",
+        "technologies": ["React", "TypeScript", "Redux", "SASS", "Webpack"],
+        "industry": "E-commerce"
+      },
+      {
+        "title": "Interactive Data Visualization Dashboard",
+        "description": "Built a dynamic dashboard for a fintech company to visualize complex financial data, allowing users to interact with charts and graphs in real-time.",
+        "roles_and_responsibilities": "Utilized D3.js with React to create interactive visualizations. Integrated with backend APIs to fetch and display data. Wrote unit and integration tests to ensure component reliability.",
+        "technologies": ["React", "JavaScript", "D3.js", "RESTful APIs"],
+        "industry": "Fintech"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "Senior Front-End Developer",
+        "company": "Innovatech Solutions",
+        "dates": "2023 - Present",
+        "description": "Lead front-end developer on the core product team, mentoring junior developers and driving architectural decisions for the user interface."
+      },
+      {
+        "title": "Front-End Developer",
+        "company": "Digital Creations Inc.",
+        "dates": "2020 - 2023",
+        "description": "Developed and maintained client websites using modern JavaScript frameworks. Worked closely with the design team to implement new features."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.S. in Computer Science",
+        "university": "University of California, Berkeley",
+        "years": "2016 - 2020"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Native"},
+      {"language": "Korean", "proficiency": "Conversational"}
+    ]
+  },
+  {
+    "name": "Rahul Patel",
+    "work_title": "Back-End Developer",
+    "summary": "Analytical back-end developer specializing in developing efficient and secure server-side applications with expertise in databases.",
+    "availability": "Full-time",
+    "total_experience": "6 years",
+    "technical_skills": [
+      {"skill": "Python", "experience": "6 Years"},
+      {"skill": "Java", "experience": "5 Years"},
+      {"skill": "SQL (PostgreSQL, MySQL)", "experience": "6 Years"},
+      {"skill": "NoSQL (MongoDB)", "experience": "4 Years"},
+      {"skill": "Django", "experience": "5 Years"},
+      {"skill": "Spring Boot", "experience": "4 Years"},
+      {"skill": "Docker", "experience": "3 Years"},
+      {"skill": "AWS", "experience": "4 Years"}
+    ],
+    "other_skills": ["API Design", "Microservices Architecture", "System Design", "Database Optimization", "Test-Driven Development (TDD)", "CI/CD"],
+    "projects": [
+      {
+        "title": "Scalable Payment Gateway",
+        "description": "Engineered a high-throughput payment gateway microservice to process transactions securely. The system was designed for high availability and low latency, handling over 1,000 transactions per second.",
+        "roles_and_responsibilities": "Designed the REST API endpoints and data models. Implemented business logic using Python with the Django REST Framework. Optimized database queries for performance. Set up CI/CD pipelines for automated deployment.",
+        "technologies": ["Python", "Django", "PostgreSQL", "Docker", "AWS (EC2, RDS)"],
+        "industry": "Fintech"
+      },
+      {
+        "title": "Inventory Management System",
+        "description": "Developed the backend for a real-time inventory management system for a large retail client, ensuring data consistency across multiple warehouses.",
+        "roles_and_responsibilities": "Built core services using Java and Spring Boot. Designed the database schema to handle complex inventory logic. Implemented a messaging queue for asynchronous updates between services.",
+        "technologies": ["Java", "Spring Boot", "MySQL", "RabbitMQ", "Microservices"],
+        "industry": "Retail"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "Back-End Developer",
+        "company": "TechGenix",
+        "dates": "2021 - Present",
+        "description": "Designing and developing server-side logic, defining and maintaining databases, and ensuring high performance and responsiveness to requests from the front-end."
+      },
+      {
+        "title": "Junior Software Developer",
+        "company": "CodeWeavers",
+        "dates": "2019 - 2021",
+        "description": "Assisted in the development of backend services and participated in code reviews and testing."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Engineering in Information Technology",
+        "university": "University of Mumbai",
+        "years": "2015 - 2019"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Advanced"},
+      {"language": "Hindi", "proficiency": "Native"},
+      {"language": "Gujarati", "proficiency": "Native"}
+    ]
+  },
+  {
+    "name": "Jessica Lee",
+    "work_title": "Full-Stack Developer",
+    "summary": "Collaborative full-stack developer skilled in both front-end and back-end technologies; delivers scalable solutions across industries.",
+    "availability": "Full-time",
+    "total_experience": "7 years",
+    "technical_skills": [
+      {"skill": "JavaScript", "experience": "7 Years"},
+      {"skill": "Python", "experience": "6 Years"},
+      {"skill": "Node.js", "experience": "5 Years"},
+      {"skill": "React", "experience": "5 Years"},
+      {"skill": "SQL (PostgreSQL)", "experience": "7 Years"},
+      {"skill": "Ruby on Rails", "experience": "4 Years"},
+      {"skill": "PHP", "experience": "3 Years"},
+      {"skill": "Docker", "experience": "4 Years"}
+    ],
+    "other_skills": ["Agile Development", "Cloud Deployment (AWS, Heroku)", "API Integration", "Database Design", "End-to-End Testing"],
+    "projects": [
+      {
+        "title": "SaaS Project Management Tool",
+        "description": "Developed a full-stack SaaS application for project management, featuring real-time collaboration, task tracking, and reporting dashboards.",
+        "roles_and_responsibilities": "Built the REST API using Node.js and Express. Developed the front-end single-page application (SPA) with React and Redux. Designed the PostgreSQL database schema and wrote complex queries. Deployed the application using Docker on AWS.",
+        "technologies": ["Node.js", "React", "PostgreSQL", "Docker", "AWS"],
+        "industry": "Software"
+      },
+      {
+        "title": "Content Management System (CMS)",
+        "description": "Created a flexible and scalable CMS for a media company, enabling editors to easily manage and publish content across multiple websites.",
+        "roles_and_responsibilities": "Developed the backend using Ruby on Rails, focusing on a modular and extensible architecture. Built a user-friendly admin interface with JavaScript. Integrated with various third-party APIs for content syndication.",
+        "technologies": ["Ruby on Rails", "JavaScript", "SQL", "API Integration"],
+        "industry": "Media"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "Full-Stack Developer",
+        "company": "VentureSoft",
+        "dates": "2020 - Present",
+        "description": "Developing and maintaining web applications from the ground up, contributing to both front-end and back-end codebases."
+      },
+      {
+        "title": "Web Developer",
+        "company": "BrightWeb",
+        "dates": "2018 - 2020",
+        "description": "Focused on building websites and web applications for small to medium-sized businesses."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science in Computer Engineering",
+        "university": "University of Toronto",
+        "years": "2014 - 2018"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Native"}
+    ]
+  },
+  {
+    "name": "Martin Schultz",
+    "work_title": "Mobile App Developer",
+    "summary": "Experienced mobile app developer passionate about iOS and Android platforms, with deep mobile architecture knowledge.",
+    "availability": "Full-time",
+    "total_experience": "4 years",
+    "technical_skills": [
+      {"skill": "Kotlin", "experience": "4 Years"},
+      {"skill": "Swift", "experience": "3 Years"},
+      {"skill": "Java", "experience": "4 Years"},
+      {"skill": "Android SDK", "experience": "4 Years"},
+      {"skill": "iOS (UIKit, SwiftUI)", "experience": "3 Years"},
+      {"skill": "Firebase", "experience": "3 Years"},
+      {"skill": "REST APIs", "experience": "4 Years"}
+    ],
+    "other_skills": ["Mobile UI/UX", "MVVM/MVC Architecture", "Agile Methodologies", "Unit Testing", "App Store Submission"],
+    "projects": [
+      {
+        "title": "Social Networking App (Android)",
+        "description": "Developed a feature-rich social networking app for Android from scratch, including real-time chat, photo sharing, and a news feed.",
+        "roles_and_responsibilities": "Wrote the entire Android application in Kotlin following MVVM architecture. Integrated Firebase for authentication, real-time database, and cloud storage. Implemented a clean and responsive user interface.",
+        "technologies": ["Kotlin", "Android SDK", "Firebase", "MVVM"],
+        "industry": "Social Media"
+      },
+      {
+        "title": "Fitness Tracking App (iOS)",
+        "description": "Built an iOS app that allows users to track their workouts, set fitness goals, and view their progress over time.",
+        "roles_and_responsibilities": "Developed the iOS application using Swift and SwiftUI. Integrated with Apple HealthKit to sync workout data. Designed and implemented the user interface and data persistence layer.",
+        "technologies": ["Swift", "SwiftUI", "HealthKit", "CoreData"],
+        "industry": "Health & Fitness"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "Mobile App Developer",
+        "company": "Appify Labs",
+        "dates": "2021 - Present",
+        "description": "Developing native mobile applications for both Android and iOS platforms for a variety of clients."
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.S. in Software Engineering",
+        "university": "RWTH Aachen University",
+        "years": "2017 - 2021"
+      }
+    ],
+    "languages": [
+      {"language": "German", "proficiency": "Native"},
+      {"language": "English", "proficiency": "Advanced"}
+    ]
+  },
+  {
+    "name": "Ethan Roberts",
+    "work_title": "Software Engineer",
+    "summary": "Highly analytical software engineer skilled at writing clear, concise code for web applications and backend systems.",
+    "availability": "Open to opportunities",
+    "total_experience": "10 years",
+    "technical_skills": [
+      {"skill": "C++", "experience": "8 Years"},
+      {"skill": "Java", "experience": "10 Years"},
+      {"skill": "Python", "experience": "7 Years"},
+      {"skill": "Go", "experience": "4 Years"},
+      {"skill": "C#", "experience": "5 Years"},
+      {"skill": "JavaScript", "experience": "6 Years"},
+      {"skill": "Kubernetes", "experience": "4 Years"},
+      {"skill": "GCP", "experience": "5 Years"}
+    ],
+    "other_skills": ["Distributed Systems", "Algorithm Design", "Data Structures", "System Architecture", "Performance Tuning", "Code Optimization"],
+    "projects": [
+      {
+        "title": "High-Frequency Trading Platform",
+        "description": "Developed core components for a high-frequency trading platform where low latency and high reliability were critical. Worked on the order matching engine and market data feed processors.",
+        "roles_and_responsibilities": "Wrote performance-critical code in C++ and Java. Optimized algorithms for speed and memory efficiency. Designed and implemented communication protocols between system components.",
+        "technologies": ["C++", "Java", "Multi-threading", "Low Latency", "Distributed Systems"],
+        "industry": "Finance"
+      },
+      {
+        "title": "Cloud-Native Logging Service",
+        "description": "Led the development of a scalable, cloud-native logging and monitoring service capable of ingesting and querying terabytes of data per day.",
+        "roles_and_responsibilities": "Architected the system using microservices running on Kubernetes. Wrote the primary data ingestion and processing services in Go. Utilized cloud infrastructure for deployment and scalability.",
+        "technologies": ["Go", "Python", "Kubernetes", "GCP", "Elasticsearch"],
+        "industry": "Cloud Computing"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "Principal Software Engineer",
+        "company": "Quantum Computing Inc.",
+        "dates": "2021 - Present",
+        "description": "Leading architectural design and implementation for next-generation software products. Mentoring a team of engineers and setting technical direction."
+      },
+      {
+        "title": "Senior Software Engineer",
+        "company": "DataStream Analytics",
+        "dates": "2018 - 2021",
+        "description": "Developed backend systems for large-scale data processing and analytics."
+      },
+      {
+        "title": "Software Engineer",
+        "company": "NextGen Software",
+        "dates": "2015 - 2018",
+        "description": "Contributed to various software projects, focusing on application development in Java and C#."
+      }
+    ],
+    "education": [
+      {
+        "degree": "M.S. in Computer Science",
+        "university": "Stanford University",
+        "years": "2013 - 2015"
+      },
+      {
+        "degree": "B.S. in Computer Engineering",
+        "university": "Georgia Institute of Technology",
+        "years": "2009 - 2013"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Native"}
+    ]
+  },
+  {
+    "name": "Ling Zhang",
+    "work_title": "Data Scientist",
+    "summary": "Data scientist adept at building and optimizing predictive models, with experience in large-scale data analytics.",
+    "availability": "Full-time",
+    "total_experience": "6 years",
+    "technical_skills": [
+      {"skill": "Python (Pandas, NumPy, Scikit-learn)", "experience": "6 Years"},
+      {"skill": "R", "experience": "5 Years"},
+      {"skill": "SQL", "experience": "6 Years"},
+      {"skill": "TensorFlow/PyTorch", "experience": "4 Years"},
+      {"skill": "Apache Spark", "experience": "3 Years"},
+      {"skill": "Julia", "experience": "2 Years"},
+      {"skill": "Tableau", "experience": "4 Years"}
+    ],
+    "other_skills": ["Machine Learning", "Statistical Modeling", "Data Visualization", "A/B Testing", "Natural Language Processing (NLP)", "Predictive Analytics"],
+    "projects": [
+      {
+        "title": "Customer Churn Prediction Model",
+        "description": "Developed a machine learning model to predict customer churn for a subscription-based service. The model achieved 92% accuracy, allowing the company to proactively target at-risk customers.",
+        "roles_and_responsibilities": "Performed exploratory data analysis to identify key predictors of churn. Engineered features and trained several classification models. Deployed the final model as a web service for real-time predictions.",
+        "technologies": ["Python", "Scikit-learn", "Pandas", "SQL", "Flask"],
+        "industry": "Telecommunications"
+      },
+      {
+        "title": "Sales Forecasting System",
+        "description": "Built a time-series forecasting system to predict product sales for the next quarter, improving inventory management and reducing stockouts.",
+        "roles_and_responsibilities": "Cleaned and processed historical sales data. Implemented and evaluated various time-series models (ARIMA, Prophet). Created interactive dashboards in Tableau to visualize forecasts and model performance.",
+        "technologies": ["Python", "R", "SQL", "Tableau", "Time-Series Analysis"],
+        "industry": "Retail"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "Data Scientist",
+        "company": "Data Insights Corp.",
+        "dates": "2021 - Present",
+        "description": "Building and deploying machine learning models to solve business problems related to customer behavior, sales forecasting, and operational efficiency."
+      },
+      {
+        "title": "Data Analyst",
+        "company": "Analytics Hub",
+        "dates": "2019 - 2021",
+        "description": "Analyzed large datasets to extract actionable insights and created reports and dashboards for stakeholders."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Master of Science in Data Science",
+        "university": "New York University",
+        "years": "2017 - 2019"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Advanced"},
+      {"language": "Mandarin", "proficiency": "Native"}
+    ]
+  },
+  {
+    "name": "Sara Voss",
+    "work_title": "DevOps Engineer",
+    "summary": "Innovative DevOps engineer focused on seamless deployment and continuous integration, bridging development and operations.",
+    "availability": "Full-time",
+    "total_experience": "8 years",
+    "technical_skills": [
+      {"skill": "Python", "experience": "7 Years"},
+      {"skill": "Bash", "experience": "8 Years"},
+      {"skill": "AWS", "experience": "7 Years"},
+      {"skill": "Terraform", "experience": "5 Years"},
+      {"skill": "Ansible", "experience": "5 Years"},
+      {"skill": "Kubernetes", "experience": "4 Years"},
+      {"skill": "Jenkins", "experience": "6 Years"},
+      {"skill": "Prometheus/Grafana", "experience": "4 Years"}
+    ],
+    "other_skills": ["Infrastructure as Code (IaC)", "CI/CD Pipelines", "System Automation", "Cloud Security", "Monitoring and Alerting", "Containerization"],
+    "projects": [
+      {
+        "title": "Automated Cloud Infrastructure Provisioning",
+        "description": "Designed and implemented a fully automated infrastructure provisioning system on AWS using Terraform and Ansible. This reduced manual setup time by 95% and ensured consistent environments across development, staging, and production.",
+        "roles_and_responsibilities": "Wrote Terraform modules for reusable infrastructure components (VPC, EC2, RDS). Developed Ansible playbooks for server configuration and software installation. Integrated the workflow into a Jenkins pipeline for one-click deployments.",
+        "technologies": ["AWS", "Terraform", "Ansible", "Jenkins", "Bash"],
+        "industry": "SaaS"
+      },
+      {
+        "title": "Kubernetes Migration and CI/CD Implementation",
+        "description": "Led the migration of a monolithic application to a microservices architecture running on a self-managed Kubernetes cluster. Established a complete CI/CD pipeline for automated builds, testing, and deployments.",
+        "roles_and_responsibilities": "Set up the Kubernetes cluster and configured networking and storage. Containerized existing services using Docker. Built a comprehensive Jenkins pipeline that automated the entire release process. Implemented monitoring with Prometheus.",
+        "technologies": ["Kubernetes", "Docker", "Jenkins", "Python", "Prometheus"],
+        "industry": "Healthcare Technology"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "Senior DevOps Engineer",
+        "company": "Cloudify Solutions",
+        "dates": "2020 - Present",
+        "description": "Architecting and managing cloud infrastructure. Leading automation initiatives and improving the reliability and scalability of systems."
+      },
+      {
+        "title": "DevOps Engineer",
+        "company": "InfraCore",
+        "dates": "2017 - 2020",
+        "description": "Managed deployment pipelines, automated operational tasks, and supported development teams with infrastructure needs."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelors in Network Engineering",
+        "university": "Technical University of Munich",
+        "years": "2013 - 2017"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Advanced"},
+      {"language": "German", "proficiency": "Native"}
+    ]
+  },
+  {
+    "name": "Owen Murphy",
+    "work_title": "QA Analyst",
+    "summary": "Detail-oriented QA analyst committed to automated and manual testing of complex software systems.",
+    "availability": "Full-time",
+    "total_experience": "5 years",
+    "technical_skills": [
+      {"skill": "Java", "experience": "4 Years"},
+      {"skill": "Python", "experience": "5 Years"},
+      {"skill": "JavaScript", "experience": "3 Years"},
+      {"skill": "Selenium WebDriver", "experience": "4 Years"},
+      {"skill": "Cypress", "experience": "3 Years"},
+      {"skill": "JIRA", "experience": "5 Years"},
+      {"skill": "SQL", "experience": "4 Years"},
+      {"skill": "Postman", "experience": "4 Years"}
+    ],
+    "other_skills": ["Test Planning", "Test Case Design", "Automation Frameworks", "Regression Testing", "Performance Testing", "API Testing"],
+    "projects": [
+      {
+        "title": "E-commerce Website Test Automation",
+        "description": "Developed a comprehensive test automation suite for an e-commerce website, covering user registration, product search, checkout, and payment processing.",
+        "roles_and_responsibilities": "Designed and implemented an automation framework using Selenium with Python. Wrote automated test scripts for critical user flows. Integrated the test suite into the CI/CD pipeline for regular execution.",
+        "technologies": ["Python", "Selenium", "Pytest", "Jenkins"],
+        "industry": "E-commerce"
+      },
+      {
+        "title": "Banking Application API Testing",
+        "description": "Performed extensive API testing for a new mobile banking application to ensure functionality, reliability, and security.",
+        "roles_and_responsibilities": "Created a collection of API tests in Postman to validate endpoints. Wrote automated API tests using Java and REST Assured. Performed security and performance testing on the APIs.",
+        "technologies": ["Java", "REST Assured", "Postman", "JMeter"],
+        "industry": "Banking"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "QA Analyst",
+        "company": "Quality Assured Inc.",
+        "dates": "2020 - Present",
+        "description": "Responsible for planning and executing manual and automated tests for web and mobile applications."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science in Information Systems",
+        "university": "University College Dublin",
+        "years": "2016 - 2020"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Native"}
+    ]
+  },
+  {
+    "name": "Priya Singh",
+    "work_title": "Cloud Architect",
+    "summary": "Cloud architect with experience in designing scalable cloud infrastructures, specializing in AWS and Azure solutions.",
+    "availability": "Full-time",
+    "total_experience": "9 years",
+    "technical_skills": [
+      {"skill": "Python", "experience": "8 Years"},
+      {"skill": "Go", "experience": "4 Years"},
+      {"skill": "AWS", "experience": "9 Years"},
+      {"skill": "Azure", "experience": "6 Years"},
+      {"skill": "Terraform", "experience": "6 Years"},
+      {"skill": "Kubernetes", "experience": "5 Years"},
+      {"skill": "Shell Scripting", "experience": "9 Years"},
+      {"skill": "Networking", "experience": "8 Years"}
+    ],
+    "other_skills": ["Cloud Strategy", "Solution Architecture", "Infrastructure Security", "Cost Optimization", "Disaster Recovery Planning", "Serverless Architecture"],
+    "projects": [
+      {
+        "title": "Multi-Cloud Strategy and Implementation",
+        "description": "Designed and led the implementation of a multi-cloud architecture for a global enterprise, leveraging both AWS and Azure to ensure high availability and avoid vendor lock-in.",
+        "roles_and_responsibilities": "Architected the core infrastructure, including networking, security, and identity management. Used Terraform to create a unified Infrastructure as Code (IaC) strategy. Designed a disaster recovery plan with cross-cloud failover.",
+        "technologies": ["AWS", "Azure", "Terraform", "Kubernetes", "Python"],
+        "industry": "Manufacturing"
+      },
+      {
+        "title": "Serverless Data Processing Pipeline",
+        "description": "Architected a serverless data processing pipeline on AWS to handle large volumes of streaming data from IoT devices.",
+        "roles_and_responsibilities": "Designed the architecture using AWS Lambda, Kinesis, and S3. Wrote Lambda functions in Python and Go for data transformation and analysis. Implemented robust monitoring and alerting for the pipeline.",
+        "technologies": ["AWS Lambda", "AWS Kinesis", "Go", "Python", "Serverless Framework"],
+        "industry": "IoT"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "Cloud Architect",
+        "company": "Stratosphere Cloud Services",
+        "dates": "2019 - Present",
+        "description": "Designing and overseeing the implementation of cloud solutions for enterprise clients."
+      },
+      {
+        "title": "Senior Cloud Engineer",
+        "company": "Nimbus IT",
+        "dates": "2016 - 2019",
+        "description": "Managed and automated cloud infrastructure, focusing on scalability and security."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Technology in Computer Science",
+        "university": "Indian Institute of Technology Delhi",
+        "years": "2012 - 2016"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Advanced"},
+      {"language": "Hindi", "proficiency": "Native"}
+    ]
+  },
+  {
+    "name": "Carlos Mendez",
+    "work_title": "UI/UX Developer",
+    "summary": "Creative UI/UX designer and developer skilled in crafting engaging and efficient user experiences for web and mobile.",
+    "availability": "Full-time",
+    "total_experience": "7 years",
+    "technical_skills": [
+      {"skill": "JavaScript", "experience": "7 Years"},
+      {"skill": "HTML5", "experience": "7 Years"},
+      {"skill": "CSS3/SASS", "experience": "7 Years"},
+      {"skill": "Figma", "experience": "6 Years"},
+      {"skill": "Sketch", "experience": "5 Years"},
+      {"skill": "Adobe XD", "experience": "5 Years"},
+      {"skill": "React", "experience": "4 Years"},
+      {"skill": "Vue.js", "experience": "3 Years"}
+    ],
+    "other_skills": ["User Research", "Wireframing", "Prototyping", "Interaction Design", "Usability Testing", "Design Systems"],
+    "projects": [
+      {
+        "title": "Mobile Banking App Redesign",
+        "description": "Led the UI/UX design and front-end development for a complete overhaul of a mobile banking app, focusing on simplifying user flows and creating a modern, intuitive interface.",
+        "roles_and_responsibilities": "Conducted user research and usability testing to identify pain points. Created wireframes, prototypes, and high-fidelity mockups in Figma. Developed the front-end of the application using React Native.",
+        "technologies": ["Figma", "React Native", "JavaScript", "User Research"],
+        "industry": "Banking"
+      },
+      {
+        "title": "Corporate Design System",
+        "description": "Designed and built a comprehensive design system to ensure brand consistency and streamline development across all of a company's digital products.",
+        "roles_and_responsibilities": "Created a library of reusable UI components in Figma. Developed the component library in React for use by other developers. Wrote documentation and usage guidelines for the design system.",
+        "technologies": ["Figma", "React", "Storybook", "CSS-in-JS"],
+        "industry": "Technology"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "UI/UX Developer",
+        "company": "Pixel Perfect",
+        "dates": "2020 - Present",
+        "description": "Designing and developing user interfaces for web and mobile applications, from concept to final implementation."
+      },
+      {
+        "title": "Web Designer",
+        "company": "Creative Minds",
+        "dates": "2018 - 2020",
+        "description": "Focused on creating visually appealing website designs and translating them into code."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Fine Arts in Graphic Design",
+        "university": "Rhode Island School of Design",
+        "years": "2014 - 2018"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Advanced"},
+      {"language": "Spanish", "proficiency": "Native"}
+    ]
+  },
+  {
+    "name": "Isabella Rossi",
+    "work_title": "Machine Learning Engineer",
+    "summary": "Detail-oriented Machine Learning Engineer specializing in natural language processing and deploying models into production.",
+    "availability": "Full-time",
+    "total_experience": "6 years",
+    "technical_skills": [
+      {"skill": "Python", "experience": "6 Years"},
+      {"skill": "TensorFlow/Keras", "experience": "5 Years"},
+      {"skill": "PyTorch", "experience": "4 Years"},
+      {"skill": "SQL", "experience": "5 Years"},
+      {"skill": "Docker", "experience": "4 Years"},
+      {"skill": "AWS (SageMaker, S3)", "experience": "4 Years"},
+      {"skill": "C++", "experience": "3 Years"},
+      {"skill": "Scala", "experience": "2 Years"}
+    ],
+    "other_skills": ["Natural Language Processing (NLP)", "Computer Vision", "MLOps", "Model Deployment", "Data Pipelines", "Deep Learning"],
+    "projects": [
+      {
+        "title": "Sentiment Analysis API",
+        "description": "Built and deployed a scalable sentiment analysis API that classifies text from social media in real-time. The API is used by marketing teams to gauge public opinion.",
+        "roles_and_responsibilities": "Trained a deep learning model (BERT) for sentiment classification. Built a REST API using Flask to serve the model. Containerized the application with Docker and deployed it on AWS using SageMaker.",
+        "technologies": ["Python", "TensorFlow", "Flask", "Docker", "AWS SageMaker"],
+        "industry": "Marketing"
+      },
+      {
+        "title": "Image Recognition System for Manufacturing",
+        "description": "Developed a computer vision system to detect defects in products on a manufacturing line, increasing quality control efficiency by 40%.",
+        "roles_and_responsibilities": "Collected and labeled a dataset of product images. Trained a convolutional neural network (CNN) for image classification. Optimized the model for real-time inference on edge devices.",
+        "technologies": ["Python", "PyTorch", "OpenCV", "C++", "Computer Vision"],
+        "industry": "Manufacturing"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "Machine Learning Engineer",
+        "company": "AI Innovations",
+        "dates": "2021 - Present",
+        "description": "Developing and deploying machine learning models into production environments."
+      },
+      {
+        "title": "Data Scientist",
+        "company": "Cognitive Analytics",
+        "dates": "2019 - 2021",
+        "description": "Focused on building predictive models and analyzing data to support business decisions."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Master of Science in Artificial Intelligence",
+        "university": "Carnegie Mellon University",
+        "years": "2017 - 2019"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Advanced"},
+      {"language": "Italian", "proficiency": "Native"}
+    ]
+  },
+  {
+    "name": "David Chen",
+    "work_title": "Game Developer",
+    "summary": "Creative game developer with extensive experience in Unity and C#, focused on creating immersive gameplay mechanics.",
+    "availability": "Full-time",
+    "total_experience": "8 years",
+    "technical_skills": [
+      {"skill": "C#", "experience": "8 Years"},
+      {"skill": "Unity Engine", "experience": "8 Years"},
+      {"skill": "C++", "experience": "6 Years"},
+      {"skill": "Unreal Engine", "experience": "3 Years"},
+      {"skill": "Python", "experience": "4 Years"},
+      {"skill": "Lua", "experience": "3 Years"},
+      {"skill": "3D Math", "experience": "7 Years"},
+      {"skill": "Shader Programming", "experience": "4 Years"}
+    ],
+    "other_skills": ["Gameplay Programming", "Game Physics", "AI for Games", "Performance Optimization", "Level Design", "Agile/Scrum"],
+    "projects": [
+      {
+        "title": "Open-World RPG",
+        "description": "Key gameplay programmer on a successful open-world RPG for PC and consoles. Implemented core mechanics including combat, character progression, and AI systems.",
+        "roles_and_responsibilities": "Developed the combat system using C# in Unity. Created a flexible AI behavior tree system for enemies. Optimized game performance to ensure a smooth frame rate on target hardware.",
+        "technologies": ["Unity", "C#", "AI Behavior Trees", "Performance Optimization"],
+        "industry": "Gaming"
+      },
+      {
+        "title": "Mobile Puzzle Game",
+        "description": "Developed a popular mobile puzzle game with millions of downloads. Responsible for all aspects of programming, from gameplay logic to UI implementation.",
+        "roles_and_responsibilities": "Built the entire game in Unity. Implemented intuitive touch controls and engaging puzzle mechanics. Integrated third-party services for ads and in-app purchases.",
+        "technologies": ["Unity", "C#", "Mobile Development", "UI/UX"],
+        "industry": "Mobile Gaming"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "Senior Game Developer",
+        "company": "Epic Quest Studios",
+        "dates": "2020 - Present",
+        "description": "Leading the development of gameplay systems for new game titles."
+      },
+      {
+        "title": "Game Developer",
+        "company": "Pixel Play Games",
+        "dates": "2017 - 2020",
+        "description": "Worked as part of a team to develop and ship several mobile and PC games."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science in Computer Science",
+        "university": "University of Southern California",
+        "years": "2013 - 2017"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Native"}
+    ]
+  },
+  {
+    "name": "Fatima Al-Jamil",
+    "work_title": "Cybersecurity Analyst",
+    "summary": "Proactive cybersecurity analyst with expertise in threat detection, vulnerability assessment, and incident response.",
+    "availability": "Full-time",
+    "total_experience": "7 years",
+    "technical_skills": [
+      {"skill": "Python", "experience": "6 Years"},
+      {"skill": "Bash", "experience": "7 Years"},
+      {"skill": "PowerShell", "experience": "5 Years"},
+      {"skill": "SQL", "experience": "6 Years"},
+      {"skill": "Wireshark", "experience": "7 Years"},
+      {"skill": "Nmap", "experience": "7 Years"},
+      {"skill": "Metasploit", "experience": "5 Years"},
+      {"skill": "SIEM (Splunk, ELK Stack)", "experience": "5 Years"}
+    ],
+    "other_skills": ["Threat Intelligence", "Vulnerability Management", "Incident Response", "Penetration Testing", "Network Security", "Digital Forensics"],
+    "projects": [
+      {
+        "title": "Incident Response Plan Development",
+        "description": "Developed and implemented a comprehensive incident response plan for a financial institution, reducing the average time to resolve security incidents by 60%.",
+        "roles_and_responsibilities": "Created playbooks for various types of security incidents. Conducted tabletop exercises to train the response team. Automated parts of the response process using Python scripts.",
+        "technologies": ["Incident Response Planning", "Python", "SIEM"],
+        "industry": "Finance"
+      },
+      {
+        "title": "Vulnerability Assessment Program",
+        "description": "Established a continuous vulnerability assessment program for a large enterprise, identifying and prioritizing security weaknesses across thousands of assets.",
+        "roles_and_responsibilities": "Managed vulnerability scanning tools (Nessus, OpenVAS). Analyzed scan results and worked with system owners to remediate vulnerabilities. Developed custom scripts to automate reporting.",
+        "technologies": ["Vulnerability Scanning", "Python", "Bash", "Reporting"],
+        "industry": "Technology"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "Cybersecurity Analyst",
+        "company": "SecureNet",
+        "dates": "2018 - Present",
+        "description": "Monitoring security events, responding to incidents, and proactively identifying and mitigating security risks."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science in Cybersecurity",
+        "university": "Purdue University",
+        "years": "2014 - 2018"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Advanced"},
+      {"language": "Arabic", "proficiency": "Native"}
+    ]
+  },
+  {
+    "name": "Kenji Tanaka",
+    "work_title": "Blockchain Developer",
+    "summary": "Innovative blockchain developer proficient in creating decentralized applications (dApps) and smart contracts on Ethereum.",
+    "availability": "Full-time",
+    "total_experience": "4 years",
+    "technical_skills": [
+      {"skill": "Solidity", "experience": "4 Years"},
+      {"skill": "JavaScript", "experience": "4 Years"},
+      {"skill": "Go", "experience": "3 Years"},
+      {"skill": "Python", "experience": "3 Years"},
+      {"skill": "Ethereum", "experience": "4 Years"},
+      {"skill": "Hardhat/Truffle", "experience": "3 Years"},
+      {"skill": "Web3.js/Ethers.js", "experience": "4 Years"},
+      {"skill": "IPFS", "experience": "2 Years"}
+    ],
+    "other_skills": ["Smart Contract Development", "dApp Architecture", "DeFi", "NFTs", "Cryptography", "Gas Optimization"],
+    "projects": [
+      {
+        "title": "Decentralized Finance (DeFi) Lending Protocol",
+        "description": "Developed the smart contracts for a DeFi lending and borrowing protocol on the Ethereum blockchain, allowing users to earn interest on their crypto assets.",
+        "roles_and_responsibilities": "Wrote and tested the Solidity smart contracts for the protocol. Focused on security and gas optimization. Developed the front-end interface for interacting with the smart contracts.",
+        "technologies": ["Solidity", "Hardhat", "Ethers.js", "React"],
+        "industry": "DeFi"
+      },
+      {
+        "title": "NFT Marketplace",
+        "description": "Built a full-stack NFT marketplace where users can mint, buy, and sell digital collectibles.",
+        "roles_and_responsibilities": "Developed the smart contracts for minting and trading NFTs (ERC-721). Created the backend service to index blockchain data. Built the front-end using JavaScript to allow users to interact with the marketplace.",
+        "technologies": ["Solidity", "JavaScript", "IPFS", "The Graph"],
+        "industry": "NFTs"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "Blockchain Developer",
+        "company": "ChainBuilders",
+        "dates": "2021 - Present",
+        "description": "Developing smart contracts and dApps for various blockchain projects."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science in Computer Science",
+        "university": "University of Tokyo",
+        "years": "2017 - 2021"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Advanced"},
+      {"language": "Japanese", "proficiency": "Native"}
+    ]
+  },
+  {
+    "name": "Chloé Dubois",
+    "work_title": "Embedded Systems Engineer",
+    "summary": "Dedicated embedded systems engineer skilled in firmware development and hardware-software integration for IoT devices.",
+    "availability": "Full-time",
+    "total_experience": "9 years",
+    "technical_skills": [
+      {"skill": "C", "experience": "9 Years"},
+      {"skill": "C++", "experience": "8 Years"},
+      {"skill": "Python", "experience": "6 Years"},
+      {"skill": "Assembly", "experience": "5 Years"},
+      {"skill": "RTOS (FreeRTOS)", "experience": "6 Years"},
+      {"skill": "Microcontrollers (ARM, AVR)", "experience": "9 Years"},
+      {"skill": "Communication Protocols (I2C, SPI, UART)", "experience": "9 Years"},
+      {"skill": "Linux Kernel", "experience": "4 Years"}
+    ],
+    "other_skills": ["Firmware Development", "Hardware-Software Integration", "Device Drivers", "Real-Time Systems", "Low-Level Debugging", "IoT"],
+    "projects": [
+      {
+        "title": "Smart Home IoT Hub",
+        "description": "Developed the firmware for a smart home hub that connects and controls various IoT devices (lights, thermostats, sensors) over Wi-Fi and Zigbee.",
+        "roles_and_responsibilities": "Wrote firmware in C and C++ running on an ARM microcontroller with FreeRTOS. Implemented device drivers for communication peripherals. Developed the wireless communication stack.",
+        "technologies": ["C/C++", "FreeRTOS", "ARM Cortex-M", "Zigbee"],
+        "industry": "IoT / Smart Home"
+      },
+      {
+        "title": "Automotive ECU Firmware",
+        "description": "Contributed to the development of firmware for an Electronic Control Unit (ECU) in a modern vehicle, responsible for engine management and diagnostics.",
+        "roles_and_responsibilities": "Wrote low-level C code for real-time control loops. Implemented CAN bus communication protocols. Ensured compliance with automotive safety standards (MISRA C).",
+        "technologies": ["C", "RTOS", "CAN bus", "Embedded Systems"],
+        "industry": "Automotive"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "Senior Embedded Systems Engineer",
+        "company": "CoreLogic Embedded",
+        "dates": "2019 - Present",
+        "description": "Designing and developing firmware for embedded systems in the industrial and consumer electronics sectors."
+      },
+      {
+        "title": "Embedded Software Engineer",
+        "company": "ConnectWorks",
+        "dates": "2016 - 2019",
+        "description": "Worked on firmware development for IoT devices."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Master's in Embedded Systems",
+        "university": "Pierre and Marie Curie University",
+        "years": "2014 - 2016"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Advanced"},
+      {"language": "French", "proficiency": "Native"}
+    ]
+  },
+  {
+    "name": "Omar Hassan",
+    "work_title": "Database Administrator",
+    "summary": "Meticulous Database Administrator experienced in managing, securing, and optimizing large-scale SQL and NoSQL databases.",
+    "availability": "Full-time",
+    "total_experience": "12 years",
+    "technical_skills": [
+      {"skill": "SQL", "experience": "12 Years"},
+      {"skill": "PostgreSQL", "experience": "10 Years"},
+      {"skill": "MySQL", "experience": "8 Years"},
+      {"skill": "Oracle (PL/SQL)", "experience": "7 Years"},
+      {"skill": "MongoDB", "experience": "5 Years"},
+      {"skill": "Python", "experience": "7 Years"},
+      {"skill": "Shell Scripting", "experience": "11 Years"},
+      {"skill": "Database Performance Tuning", "experience": "10 Years"}
+    ],
+    "other_skills": ["Database Design", "Backup and Recovery", "High Availability", "Replication", "Security Hardening", "Automation"],
+    "projects": [
+      {
+        "title": "Database Migration to the Cloud",
+        "description": "Planned and executed the migration of a large on-premise Oracle database to PostgreSQL on AWS RDS with minimal downtime.",
+        "roles_and_responsibilities": "Architected the migration strategy. Wrote scripts for data extraction, transformation, and loading (ETL). Configured replication and performed the final cutover. Optimized the new database for cloud performance.",
+        "technologies": ["Oracle", "PostgreSQL", "AWS RDS", "Python", "SQL"],
+        "industry": "Enterprise Software"
+      },
+      {
+        "title": "High-Availability Database Cluster",
+        "description": "Designed and implemented a high-availability cluster for a critical PostgreSQL database, ensuring 99.99% uptime.",
+        "roles_and_responsibilities": "Set up a multi-node cluster with automatic failover and load balancing. Configured streaming replication for data redundancy. Developed monitoring and alerting scripts to proactively identify issues.",
+        "technologies": ["PostgreSQL", "Replication", "High Availability", "Shell Scripting"],
+        "industry": "E-commerce"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "Principal Database Administrator",
+        "company": "DataCorp",
+        "dates": "2017 - Present",
+        "description": "Overseeing the entire database infrastructure, responsible for performance, security, and reliability."
+      },
+      {
+        "title": "Database Administrator",
+        "company": "InfoSystems",
+        "dates": "2013 - 2017",
+        "description": "Managed and maintained SQL and NoSQL databases for various applications."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science in Information Technology",
+        "university": "Cairo University",
+        "years": "2009 - 2013"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Advanced"},
+      {"language": "Arabic", "proficiency": "Native"}
+    ]
+  },
+  {
+    "name": "Ava Nguyen",
+    "work_title": "Junior Front-End Developer",
+    "summary": "Eager and fast-learning junior front-end developer with a strong foundation in modern JavaScript frameworks.",
+    "availability": "Full-time",
+    "total_experience": "1 year",
+    "technical_skills": [
+      {"skill": "JavaScript", "experience": "1 Year"},
+      {"skill": "HTML5", "experience": "1 Year"},
+      {"skill": "CSS3", "experience": "1 Year"},
+      {"skill": "React", "experience": "1 Year"},
+      {"skill": "Git", "experience": "1 Year"},
+      {"skill": "REST APIs", "experience": "1 Year"}
+    ],
+    "other_skills": ["Responsive Web Design", "Component-Based Development", "Problem Solving", "Team Collaboration", "Agile Methodologies"],
+    "projects": [
+      {
+        "title": "Company Website Redesign",
+        "description": "Assisted in the redesign and development of the company's public-facing website using React.",
+        "roles_and_responsibilities": "Developed new UI components based on Figma designs. Wrote clean and maintainable code. Fixed bugs and participated in code reviews. Collaborated with senior developers to implement features.",
+        "technologies": ["React", "JavaScript", "CSS", "HTML"],
+        "industry": "Marketing"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "Junior Front-End Developer",
+        "company": "Web Solutions Co.",
+        "dates": "2024 - Present",
+        "description": "Contributing to the development of web applications and learning from senior members of the team."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Coding Bootcamp Certificate",
+        "university": "General Assembly",
+        "years": "2024"
+      },
+      {
+        "degree": "Bachelor of Arts in Communications",
+        "university": "University of Washington",
+        "years": "2019 - 2023"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Native"},
+      {"language": "Vietnamese", "proficiency": "Conversational"}
+    ]
+  },
+  {
+    "name": "Liam O'Connell",
+    "work_title": "Site Reliability Engineer",
+    "summary": "Results-driven Site Reliability Engineer with a passion for automating infrastructure and improving system reliability.",
+    "availability": "Full-time",
+    "total_experience": "7 years",
+    "technical_skills": [
+      {"skill": "Go", "experience": "5 Years"},
+      {"skill": "Python", "experience": "7 Years"},
+      {"skill": "Bash", "experience": "7 Years"},
+      {"skill": "Kubernetes", "experience": "5 Years"},
+      {"skill": "Prometheus", "experience": "5 Years"},
+      {"skill": "Terraform", "experience": "4 Years"},
+      {"skill": "GCP", "experience": "6 Years"},
+      {"skill": "Ruby", "experience": "3 Years"}
+    ],
+    "other_skills": ["System Automation", "Monitoring and Alerting", "Incident Management", "Capacity Planning", "Distributed Systems", "Infrastructure as Code"],
+    "projects": [
+      {
+        "title": "Automated Incident Response System",
+        "description": "Built an automated incident response system that detects common issues from monitoring alerts and attempts to self-heal, significantly reducing on-call engineer toil.",
+        "roles_and_responsibilities": "Wrote automation scripts in Go and Python. Integrated with the Prometheus alerting system. Developed runbooks for automated remediation actions.",
+        "technologies": ["Go", "Python", "Prometheus", "Automation"],
+        "industry": "Cloud Services"
+      },
+      {
+        "title": "SLO/SLI Framework Implementation",
+        "description": "Led the effort to define and implement Service Level Objectives (SLOs) and Service Level Indicators (SLIs) for all critical services.",
+        "roles_and_responsibilities": "Worked with product and development teams to define meaningful SLOs. Created dashboards in Grafana to track SLIs. Set up alerting based on error budgets to proactively manage reliability.",
+        "technologies": ["Prometheus", "Grafana", "Kubernetes", "SRE Principles"],
+        "industry": "SaaS"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "Site Reliability Engineer",
+        "company": "Reliable Systems",
+        "dates": "2018 - Present",
+        "description": "Ensuring the reliability, scalability, and performance of large-scale distributed systems."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Engineering",
+        "university": "Trinity College Dublin",
+        "years": "2014 - 2018"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Native"}
+    ]
+  },
+  {
+    "name": "Sofia Petrova",
+    "work_title": "AI Research Scientist",
+    "summary": "AI research scientist focused on deep learning and reinforcement learning, with publications in top-tier academic conferences.",
+    "availability": "Full-time",
+    "total_experience": "5 years",
+    "technical_skills": [
+      {"skill": "Python", "experience": "5 Years"},
+      {"skill": "PyTorch", "experience": "5 Years"},
+      {"skill": "TensorFlow", "experience": "4 Years"},
+      {"skill": "C++", "experience": "4 Years"},
+      {"skill": "Julia", "experience": "3 Years"},
+      {"skill": "MATLAB", "experience": "3 Years"},
+      {"skill": "CUDA", "experience": "3 Years"}
+    ],
+    "other_skills": ["Deep Learning", "Reinforcement Learning", "Computer Vision", "Academic Research", "Algorithm Development", "Mathematical Modeling"],
+    "projects": [
+      {
+        "title": "Generative Adversarial Network (GAN) Research",
+        "description": "Conducted research on novel architectures for Generative Adversarial Networks to produce high-resolution, realistic images. Published findings in a top AI conference.",
+        "roles_and_responsibilities": "Designed and implemented new GAN models in PyTorch. Conducted extensive experiments on large image datasets. Wrote and published a research paper detailing the results.",
+        "technologies": ["PyTorch", "Python", "CUDA", "Deep Learning"],
+        "industry": "Academia / AI Research"
+      },
+      {
+        "title": "Reinforcement Learning for Robotics",
+        "description": "Developed a reinforcement learning algorithm to train a robotic arm to perform complex manipulation tasks.",
+        "roles_and_responsibilities": "Implemented the reinforcement learning agent in Python. Trained the agent in a simulated environment and then transferred the policy to a physical robot. Optimized the algorithm for faster learning.",
+        "technologies": ["Python", "PyTorch", "Reinforcement Learning", "Robotics"],
+        "industry": "Robotics"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "AI Research Scientist",
+        "company": "Future AI Lab",
+        "dates": "2020 - Present",
+        "description": "Conducting fundamental research in deep learning and reinforcement learning."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Ph.D. in Artificial Intelligence",
+        "university": "ETH Zurich",
+        "years": "2016 - 2020"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Advanced"},
+      {"language": "Russian", "proficiency": "Native"}
+    ]
+  },
+  {
+    "name": "Samuel Jones",
+    "work_title": "Senior Cloud Engineer",
+    "summary": "Certified senior cloud engineer specializing in multi-cloud environments (AWS, GCP, Azure) and infrastructure as code.",
+    "availability": "Full-time",
+    "total_experience": "11 years",
+    "technical_skills": [
+      {"skill": "Python", "experience": "10 Years"},
+      {"skill": "Go", "experience": "5 Years"},
+      {"skill": "Terraform (HCL)", "experience": "7 Years"},
+      {"skill": "Bash", "experience": "11 Years"},
+      {"skill": "AWS", "experience": "10 Years"},
+      {"skill": "GCP", "experience": "6 Years"},
+      {"skill": "Azure", "experience": "5 Years"},
+      {"skill": "Kubernetes", "experience": "6 Years"}
+    ],
+    "other_skills": ["Infrastructure as Code (IaC)", "Cloud Architecture", "CI/CD", "Containerization", "Cloud Security", "Cost Management"],
+    "projects": [
+      {
+        "title": "Enterprise Cloud Landing Zone",
+        "description": "Designed and built a secure and scalable cloud landing zone on AWS for a large enterprise, providing a standardized environment for deploying new applications.",
+        "roles_and_responsibilities": "Used Terraform to automate the creation of networking, identity and access management (IAM), and security controls. Established best practices for logging, monitoring, and governance.",
+        "technologies": ["AWS", "Terraform", "Python", "Cloud Security"],
+        "industry": "Finance"
+      },
+      {
+        "title": "Container Orchestration Platform",
+        "description": "Led the development of a managed Kubernetes platform on GCP to streamline application deployment and management for development teams.",
+        "roles_and_responsibilities": "Built and maintained the Google Kubernetes Engine (GKE) clusters. Developed a CI/CD pipeline for automated deployment of containerized applications. Provided support and training to developers.",
+        "technologies": ["GCP", "Kubernetes (GKE)", "Docker", "Go", "CI/CD"],
+        "industry": "Technology"
+      }
+    ],
+    "work_history": [
+      {
+        "title": "Senior Cloud Engineer",
+        "company": "CloudScape",
+        "dates": "2017 - Present",
+        "description": "Architecting, building, and managing cloud infrastructure across multiple cloud providers."
+      },
+      {
+        "title": "Systems Administrator",
+        "company": "DataCenter Ops",
+        "dates": "2014 - 2017",
+        "description": "Managed on-premise servers and network infrastructure before transitioning to the cloud."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science in Computer Information Systems",
+        "university": "University of Texas at Austin",
+        "years": "2010 - 2014"
+      }
+    ],
+    "languages": [
+      {"language": "English", "proficiency": "Native"}
+    ]
+  }
+]

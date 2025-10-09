@@ -67,6 +67,14 @@
   border: 1px solid #E6EAF2;
   border-radius: 12px;
   padding: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  border-color: #4A70FF;
 }
 
 .profile-header {
@@ -146,6 +154,69 @@
   font-weight: 600;
 }
 
+/* Pagination Styles */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 32px;
+  padding: 20px 0;
+}
+
+.pagination-btn {
+  background: #fff;
+  border: 1px solid #E6EAF2;
+  color: #4A4A4A;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  background: #4A70FF;
+  color: white;
+  border-color: #4A70FF;
+}
+
+.pagination-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination-numbers {
+  display: flex;
+  gap: 8px;
+}
+
+.pagination-number {
+  background: #fff;
+  border: 1px solid #E6EAF2;
+  color: #4A4A4A;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pagination-number:hover {
+  background: #F5F9FC;
+  border-color: #4A70FF;
+}
+
+.pagination-number.active {
+  background: #4A70FF;
+  color: white;
+  border-color: #4A70FF;
+}
+
 @media (max-width: 1024px) {
   .profiles-grid {
     grid-template-columns: 1fr;
@@ -155,6 +226,33 @@
   }
   .finddev-sidebar {
     position: static;
+  }
+  
+  .pagination {
+    gap: 8px;
+  }
+  
+  .pagination-number {
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .pagination-numbers {
+    gap: 4px;
+  }
+  
+  .pagination-number {
+    width: 32px;
+    height: 32px;
+    font-size: 13px;
+  }
+  
+  .pagination-btn {
+    padding: 8px 16px;
+    font-size: 14px;
   }
 }
 
